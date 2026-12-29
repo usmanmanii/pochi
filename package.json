@@ -2,6 +2,8 @@
   "name": "@getpochi/monorepo",
   "private": true,
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "check": "npm-run-all check:default check:test check:ast-grep",
     "fix": "npm-run-all 'check:default -- --write' 'check:test -- --write'",
     "check:ast-grep": "ast-grep scan",
